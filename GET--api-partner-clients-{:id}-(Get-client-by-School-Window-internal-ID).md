@@ -7,11 +7,11 @@ https://admin.schoolwindow.app/api/partner/clients/{:id}
 
 The ID in the URL refers to School Windows internal ID
 
-#### Resource Information:
-**Response Formats:** JSON
-**Requires Bearer Token:** Yes
-**Rate Limited:** Yes
-**Requests Per 1-minute window:** 10
+### Resource Information:
+- **Response Formats:** JSON
+- **Requires Bearer Token:** Yes
+- **Rate Limited:** Yes
+- **Requests Per 1-minute window:** 10
 
 
 #### Example Response:
