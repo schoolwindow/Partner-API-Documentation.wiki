@@ -61,7 +61,7 @@ Expected Request Body when sending a Push Notification related to a URL:
        "updated_at": "2023-02-05T22:57:58.734Z",
        "sent_via_api": true,
        "partner_identifier": 1,
-       "menu_link_id": 311
+       "url": "https://schoolwindow.app"
    }
 }
 ```
