@@ -3,7 +3,7 @@
 ### Resource URL: 
 https://admin.schoolwindow.app/api/partner/users?client_id={:id}
 
-This endpoint returns all users who have installed the app along with their information.
+This endpoint returns all users who have installed the app, along with their information.
 
 ### Resource Information:
 - **Response Formats:** JSON
