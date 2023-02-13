@@ -7,7 +7,7 @@ The ID in the URL refers to your internal ID, you can use this endpoint to find 
 
 School Window's internal ID is required to make calls for all other endpoints. It is recommended you store this once and re-use it. This value will never change.
 
-You can use this to get the information we store about the Client, including the navigation button ID you’ll need when sending push notifications to a navigation button.
+You can use this to get the information we store about the client, including the navigation button ID you’ll need when sending push notifications to a navigation button.
 
 ### Resource Information:
 
