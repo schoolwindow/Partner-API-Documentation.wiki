@@ -3,11 +3,11 @@
 ### Resource URL: 
 https://admin.schoolwindow.app/api/partner/clients/partner/{:id}
 
-The ID in the URL refers to your internal ID, you can use this endpoint to find out School Windows internal ID.
+The ID in the URL refers to your internal ID, you can use this endpoint to find out School Window's internal ID.
 
-School Windows internal ID is required to make calls for all other endpoints, it is recommended you store this once and re-use it. This value will never change.
+School Window's internal ID is required to make calls for all other endpoints. It is recommended you store this once and re-use it. This value will never change.
 
-You can use this to get the information we store about the Client, including the navigation button ID you’ll need when sending push notifications about a navigation button.
+You can use this to get the information we store about the Client, including the navigation button ID you’ll need when sending push notifications to a navigation button.
 
 ### Resource Information:
 
@@ -24,7 +24,7 @@ You can use this to get the information we store about the Client, including the
    "status": 200,
    "client": {
        "id": 14,
-       "name": "Duncans Test",
+       "name": "Stuartholme School",
        "navigation_button": {
            "id": 311,
            "name": "About the SSCA",
