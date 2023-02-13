@@ -1,6 +1,6 @@
 # GET /api/partner/clients/{:id}
 
-You can use this to get the information we store about the Client, including the Navigation Button ID you’ll need when sending push notifications relating to a specific URL.
+You can use this to get the information we store about the client, including the Navigation Button ID you’ll need when sending push notifications relating to a specific URL.
 
 Resource URL: 
 https://admin.schoolwindow.app/api/partner/clients/{:id}
