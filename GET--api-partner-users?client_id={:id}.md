@@ -19,7 +19,7 @@ This endpoint returns all users who have installed the app, along with their inf
    "users": [
        {
            "id": 2706,
-           "name": "Test",
+           "name": "Sam Cambridge",
            "email": "sam.cambridge@gmail.com",
            "gdpr_consent": true,
            "created_at": "2022-07-20T21:18:12.060Z",
