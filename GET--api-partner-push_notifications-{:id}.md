@@ -7,8 +7,9 @@ The ID in the resource URL is the one you’ll receive in the response after cre
 
 You’ll receive a list of recipients and their current status:
 
-`Ok` means they received the notification
-`Opened` means they have opened the notification
+`Ok` means they received the notification.
+
+`Opened` means they have opened the notification.
 
 In the event of a push notification error, you will receive information as to why in the “issues” field.
 
