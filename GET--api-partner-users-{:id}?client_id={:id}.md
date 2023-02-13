@@ -3,7 +3,7 @@
 ### Resource URL: 
 https://admin.schoolwindow.app/api/partner/users/?client_id={:id}
 
-This endpoint returns information related to a particular user who has installed the app, the {:id} referenced in the url can be found by fetching the above users' index endpoint. This ID will never change.
+This endpoint returns information related to a particular user who has installed the app, the {:id} referenced in the url can be found by fetching the above user's index endpoint. This ID will never change.
 
 ### Resource Information:
 - **Response Formats:** JSON
