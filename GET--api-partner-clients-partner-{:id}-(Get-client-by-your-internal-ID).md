@@ -9,7 +9,7 @@ The ID in the URL refers to the internal partner ID School Window has given you.
 
 School Window's internal Client ID is required to make calls for all other endpoints. It is recommended you store this once and re-use it. This value will never change.
 
-You can use this to get the information we store about the Client, including the navigation button ID you’ll need when sending push notifications to a navigation button.
+You can use this to get the information we store about the Client, including the navigation button ID you’ll need when sending push notifications relating to a specific URL.
 
 ### Resource Information:
 
