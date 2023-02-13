@@ -1,9 +1,13 @@
 # GET /api/partner/categories?client_id={:id}
 
+So that users can easily find content relevant to their interests, each app filters social media posts by category. These are set by the client during onboarding, and are typically things like: music; sport; school news; or alumni news.
+
+![Categories](https://v5.airtableusercontent.com/v1/15/15/1676268000000/0YaFi8LZAuJs22hN2ybbKQ/tq3akU6Daotqp0_sz9-ISyMEhTj7ijOoQgPYpIgL6ORuO4YViMHFAL2j8TsixIV5eSuK_Y_XXXHV47fgZxcAwm3UeUYKgN2keHJsEns-ju8/ZjxQRa-3iTh-a8eUIVglJYJZR22N-bD0udB42fF8JZI)
+
 ### Resource URL: 
 https://admin.schoolwindow.app/api/partner/categories?client_id={:id}
 
-This endpoint returns all of the categories available to an app
+This endpoint returns all of the categories available to an app.
 
 ### Resource Information:
 - **Response Formats:** JSON
